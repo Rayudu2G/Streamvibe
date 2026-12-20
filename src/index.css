@@ -173,7 +173,7 @@ h2 {
 .row {
   display: flex;
   gap: 16px;
-  overflow: auto;
+  overflow-x: auto;
   scrollbar-width: none;
   scroll-snap-type: x mandatory;
 }
