@@ -6,6 +6,7 @@ export const shows = [
     year: 2026,
     rating: 9.1,
     poster: "/1.jpg",
+    video: "/videos/1.mp4",
     trending: true,
   },
   {
@@ -15,6 +16,7 @@ export const shows = [
     year: 2025,
     rating: 8.7,
     poster: "/2.jpg",
+    video: "/videos/2.mp4",
     trending: true,
   },
   {
@@ -24,6 +26,7 @@ export const shows = [
     year: 2026,
     rating: 8.4,
     poster: "/3.jpg",
+    video: "/videos/3.mp4",
     trending: true,
   },
   {
@@ -33,6 +36,7 @@ export const shows = [
     year: 2024,
     rating: 9.2,
     poster: "/4.jpg",
+    video: "/videos/4.mp4",
     trending: true,
   },
   {
@@ -42,6 +46,7 @@ export const shows = [
     year: 2025,
     rating: 7.9,
     poster: "/5.jpg",
+    video: "/videos/5.mp4",
     trending: true,
   },
   {
@@ -51,6 +56,7 @@ export const shows = [
     year: 2026,
     rating: 8.6,
     poster: "/6.jpg",
+    video: "/videos/6.mp4",
     trending: true,
   },
   {
@@ -60,6 +66,7 @@ export const shows = [
     year: 2024,
     rating: 8.2,
     poster: "/7.jpg",
+    video: "/videos/7.mp4",
   },
   {
     id: 8,
@@ -68,6 +75,7 @@ export const shows = [
     year: 2026,
     rating: 8.9,
     poster: "/8.jpg",
+    video: "/videos/8.mp4",
     trending: true,
   },
   {
@@ -77,6 +85,7 @@ export const shows = [
     year: 2023,
     rating: 7.8,
     poster: "/9.jpg",
+    video: "/videos/9.mp4",
   },
   {
     id: 10,
@@ -85,6 +94,7 @@ export const shows = [
     year: 2025,
     rating: 8.8,
     poster: "/10.jpg",
+    video: "/videos/10.mp4",
   },
   {
     id: 11,
@@ -93,6 +103,7 @@ export const shows = [
     year: 2026,
     rating: 8.1,
     poster: "/11.jpg",
+    video: "/videos/11.mp4",
   },
   {
     id: 12,
@@ -101,5 +112,6 @@ export const shows = [
     year: 2024,
     rating: 8.5,
     poster: "/12.jpg",
+    video: "/videos/12.mp4",
   },
 ];

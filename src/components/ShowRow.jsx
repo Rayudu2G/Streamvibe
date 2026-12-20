@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import ShowCard from "./ShowCard";
 
-export default function ShowRow({ title, shows }) {
+export default function ShowRow({ title, shows, onPlay }) {
   const row = useRef(null);
   function slide(direction) {
     row.current.scrollBy({
@@ -22,7 +22,7 @@ export default function ShowRow({ title, shows }) {
       </div>
       <div className="row" ref={row}>
         {shows.map((show) => (
-          <ShowCard key={show.id} show={show} />
+          <ShowCard key={show.id} show={show} onPlay={onPlay} />
         ))}
       </div>
     </section>

@@ -1,14 +1,14 @@
-export default function Navbar({ onSearch }) {
+export default function Navbar({ onSearch, search }) {
   return (
     <header>
-      <a href="#home" className="brand">
+      <a href="#home" onClick={() => onSearch("")} className="brand">
         <i />
         StreamVibe
       </a>
       <nav>
-        <a href="#home">Home</a>
-        <a href="#trending">Trending</a>
-        <a href="#comedy">Comedy</a>
+        <a href="#home" onClick={() => onSearch("")}>Home</a>
+        <a href="#trending" onClick={() => onSearch("")}>Trending</a>
+        <a href="#comedy" onClick={() => onSearch("")}>Comedy</a>
       </nav>
       <label>
         <svg
@@ -24,6 +24,7 @@ export default function Navbar({ onSearch }) {
         </svg>
         <input
           type="search"
+          value={search}
           placeholder="Search shows"
           aria-label="Search shows"
           onChange={(e) => onSearch(e.target.value)}
